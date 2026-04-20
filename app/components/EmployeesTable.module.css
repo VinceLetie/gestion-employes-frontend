@@ -1,0 +1,139 @@
+.wrapper {
+  width: 100%;
+  max-width: 940px;
+  margin: auto 200px;
+  font-family: Arial, sans-serif;
+}
+
+.tableCard {
+  background: #d9d9d9;
+  border-radius: 8px;
+  padding: 0;
+  box-shadow: 8px 10px 0 #00000052;
+  overflow: hidden;
+}
+
+.headerRow {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr 1.2fr 1fr 90px;
+  align-items: center;
+  background: #aeb2b2;
+  color: white;
+  font-size: 22px;
+  min-height: 70px;
+  padding: 0 10px;
+}
+
+.body {
+  max-height: 444px;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.body::-webkit-scrollbar {
+  width: 8px;
+}
+
+.body::-webkit-scrollbar-thumb {
+  background: #b8b8b8;
+  border-radius: 8px;
+}
+
+.body::-webkit-scrollbar-track {
+  background: #e7e7e7;
+}
+
+.dataRow {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr 1.2fr 1fr 90px;
+  align-items: center;
+  min-height: 55px;
+  padding: 0 10px;
+  color: #444;
+  font-size: 16px;
+}
+
+.rowLight {
+  background: #ececec;
+}
+
+.rowDark {
+  background: #e3e3e3;
+}
+
+.dataRow:hover {
+  background: #d7d7d7;
+  cursor: pointer;
+}
+
+.colNum,
+.colNom,
+.colSalaire,
+.colObs {
+  padding: 0 30px;
+}
+
+.colActions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 10px;
+}
+
+.refreshBtn {
+  background: transparent;
+  border: none;
+  font-size: 32px;
+  color: black;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.refreshBtn:hover {
+  transform: rotate(20deg);
+}
+.actionBtn {
+  width: 26px;
+  height: 26px;
+  border: none;
+  border-radius: 50%;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.actionBtn:hover {
+  transform: scale(1.08);
+  opacity: 0.92;
+}
+.editBtn {
+  background: #2d9bf0;
+}
+
+.deleteBtn {
+  background: #ff4a3d;
+}
+
+.stateRow,
+.stateRowError {
+  min-height: 288px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  background: #ececec;
+}
+
+.stateRowError {
+  color: #c62828;
+}
+
+.message {
+  margin: 10px 10px;
+  color: #1fa31f;
+  font-size: 16px;
+}
